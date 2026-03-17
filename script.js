@@ -79,7 +79,7 @@ let addCart = document.querySelector('.addCart')
 let receipt = document.querySelector('.receipt')
 let receiptWindow = document.querySelector('.receipt__window')
 let receiptWindowOut = document.querySelector('.receipt__window-out')
-let receiptWindowBtn = document.querySelector('.receipt__window-out')
+let receiptWindowBtn = document.querySelector('.receipt__window-btn')
 
 addCart.addEventListener('click', function () {
 receipt.style.display = 'flex'
